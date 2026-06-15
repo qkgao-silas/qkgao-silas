@@ -1,14 +1,14 @@
 # Hi, I'm Qingkuo Gao 👋
 
-I am an undergraduate student majoring in Communication Engineering, with interests in signal processing, computer vision, intelligent perception, and artificial intelligence.
+I am an undergraduate student majoring in Communication Engineering, with interests in signal processing, electronic systems, artificial intelligence, and intelligent perception.
 
 ## Research Interests
 
 - Signal Processing and Information Processing
+- Artificial Intelligence and Intelligent agent
+- Electronic Systems
 - Computer Vision and Object Detection
 - Intelligent Perception
-- Artificial Intelligence
-- Multi-sensor Fusion and State Estimation
 
 ## Featured Projects
 
@@ -16,22 +16,20 @@ I am an undergraduate student majoring in Communication Engineering, with intere
 
 Developed a lightweight object detection and edge deployment system for dual mobile robots, involving dataset construction, YOLOv3 Nano training, embedded vision deployment, and master-slave cooperative control.
 
-> The project is currently associated with an ongoing competition. Core source code and implementation details are temporarily private.
+> Built an intelligent data annotation workflow based on YOLO models to improve the efficiency of object detection dataset construction.
 
 ### CTRV-EKF Localization
 
-Implemented a five-dimensional planar localization model based on CTRV motion modeling and Extended Kalman Filtering.
+Implemented a five-dimensional planar localization model based on CTRV motion modeling and Extended Kalman Filtering,making the navigation more robust and smooth.
 
-### Intelligent Annotation Tool
-
-Built an intelligent data annotation workflow based on YOLO models to improve the efficiency of object detection dataset construction.
+> The control algorithm employs a PID controller: positional PID for servo motors and incremental PID for brushless motors.
 
 ## Technical Skills
 
 - Programming: Python, C, C++, MATLAB
 - AI and Vision: YOLO, OpenCV, PyTorch
-- Algorithms: EKF, ESKF, CTRV, Digital Signal Processing
-- Embedded Platforms: OpenART Plus, MCX Vision
+- Algorithms: EKF, PID, Object Detection
+- Embedded Platforms: TC264, CYT4BB7, OpenART
 - Tools: Git, GitHub, VS Code, PyCharm
 
 ## Contact

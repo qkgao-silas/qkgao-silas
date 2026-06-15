@@ -22,7 +22,7 @@ Developed a lightweight object detection and edge deployment system for dual mob
 
 Implemented a five-dimensional planar localization model based on CTRV motion modeling and Extended Kalman Filtering,making the navigation more robust and smooth.
 
-> The control algorithm employs a PID controller: positional PID for servo motors and incremental PID for brushless motors.
+> The control algorithm employs PID control: positional PID for servo motors and incremental PID for brushless motors.
 
 ## Technical Skills
 
